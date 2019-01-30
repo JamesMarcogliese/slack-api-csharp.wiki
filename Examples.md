@@ -15,8 +15,7 @@ PostMessageOKResponse res = await slackWebAPI.Chat.PostMessageAsync(token: acces
 
 # Using the JSON EventApi Wrapper Object in a .Net Controller
 
-```c#
-<pre>
+<pre><code>
 using Slack.Api.CSharp.EventsApi;
 
 namespace slackBot.Controllers
@@ -26,11 +25,10 @@ namespace slackBot.Controllers
     public class EventsController : ControllerBase
     {
         [HttpPost]
-        public IActionResult Event([FromBody] <b>SlackEvent</b> request)
+        public IActionResult Event([FromBody]<b>SlackEvent</b> request)
         {
              // DoSomething();
         }
     }
 }
 </pre>
-```
