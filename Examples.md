@@ -25,7 +25,7 @@ namespace slackBot.Controllers
     public class EventsController : ControllerBase
     {
         [HttpPost]
-        public IActionResult Event([FromBody]**SlackEvent **request)
+        public IActionResult Event([FromBody] **SlackEvent** request)
         {
              // DoSomething();
         }
