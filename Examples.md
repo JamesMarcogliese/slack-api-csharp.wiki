@@ -1,3 +1,18 @@
+# Sending a message to a channel
+
+```c#
+using Slack.Api.CSharp.WebApi;
+
+string accessToken = "xoxp-EXAMPLE-ACCESS-TOKEN";     
+string channel = "D0PNCRP9N";
+string message = "This is a test message!";
+
+ISlackWebAPI slackWebAPI = new SlackWebAPI(); 
+
+PostMessageOKResponse res = slackWebAPI.Chat.PostMessage(token: accessToken, text: message, channel: channel); 
+
+```
+
 # Sending a message to a channel (Async)
 
 ```c#
